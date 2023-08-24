@@ -3,4 +3,4 @@
 
 ## Descripción:
 
-La Calculadora Web es una aplicación interactiva que permite a los usuarios realizar cálculos matemáticos básicos en línea. Esta aplicación utiliza las tecnologías web estándar, como HTML, JavaScript y CSS, para proporcionar una interfaz de usuario intuitiva y funcional.
+Este proyecto es una calculadora web básica que incluye funcionalidad de inicio de sesión para los usuarios. Los usuarios pueden registrarse o iniciar sesión para acceder a la calculadora y realizar operaciones matemáticas simples.
